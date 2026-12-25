@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm RobinJYoung813 🌊
 
-<!--
-**RobinJYoung813/RobinJYoung813** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Thai & Danish speaker
 
-Here are some ideas to get you started:
+I'm a researcher. Code. Coffee. Repeat. Writing from Vilnius, Lithuania.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Quick intro
+
+- 🎯 Interested in type systems and CSS
+- 🔭 Currently building a game prototype
+
+## Spoken languages
+
+- Speaks Dutch
+
+## Away from the keyboard
+
+- Enjoys surfing and fantasy books
+- Weekends are for side projects and long walks
+
+## Toolbox
+
+- `TypeScript & Next.js`
+- `Python & Django`
+- `Perl`
+- `SQL`
+- `Zig`
+- `Python`
+
+_Feel free to reach out if something here resonates._
